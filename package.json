@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@bulgariamitko/mcp-server-mysql-write": "^2.0.7"
+  }
+}

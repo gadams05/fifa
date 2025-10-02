@@ -1,0 +1,61 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+cards.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database backups
+backup_*.sql
+*.sql.gz
+
+# But keep setup scripts
+!setup_db.sql
+!schema.sql
+
+# Scraped data
+cards/
+blocked_screenshots/
+debug_screenshot.png
+failed_players.txt
+
+# Scripts
+*.sh
